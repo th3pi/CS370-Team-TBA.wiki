@@ -1,2 +1,2 @@
-### [Guidelines](https://github.com/th3pi/CS370-Team-TBA/wiki#guidelines)
+### [Guidelines](https://github.com/th3pi/CS370-Team-TBA/wiki/CollegeHub-Wiki#guidelines)
 - [CollegeHub Android App Structure Guidelines](https://github.com/th3pi/CS370-Team-TBA/wiki/CollegeHub-Android-App-Structure-Guidelines)
